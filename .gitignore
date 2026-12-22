@@ -1,0 +1,26 @@
+# Ambiente virtual e Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Dados locais (manter apenas estrutura via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Experimentos e artefatos futuros (MLflow / modelos)
+mlruns/
+mlartifacts/
+mlflow.db
+models/*.joblib
+models/*.pkl
+
+# Segredos e editor
+.env
+.vscode/
+.DS_Store
